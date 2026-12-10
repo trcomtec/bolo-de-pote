@@ -98,7 +98,7 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
   <div class="wrap center">
     <span class="eyebrow">🍰 E-book · Confeitaria como renda extra</span>
     <h1>Aprenda a fazer e vender <span class="hl">bolo de pote</span></h1>
-    <p class="sub">Um guia direto com receitas, montagem, precificação e como vender — para você começar sua renda extra na cozinha de casa, mesmo começando do zero.</p>
+    <p class="sub">Receitas, montagem, precificação e como vender — com a conta da primeira fornada feita para você não precificar no chute, mesmo começando do zero.</p>
     <div class="price-line">Acesso imediato · PDF com 31 páginas</div>
     <div class="price-big">R$ 14,90</div>
     <a class="btn" href="https://pay.hotmart.com/K108055758S?checkoutMode=10">Quero o e-book</a>
@@ -106,7 +106,17 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
   </div>
 </header>
 
-<section>
+<section style="padding-top:28px">
+  <div class="wrap">
+    <h2 class="center">A conta da <span class="hl">primeira fornada</span></h2>
+    <div class="card center">
+      <p><strong>Exemplo do guia:</strong> custo de R$ 46,70 para produzir a fornada, faturamento de R$ 120 vendendo os potes e sobra de R$ 73,32 antes de contar o seu tempo.</p>
+      <p>Custos e preços variam por cidade e mercado — por isso o e-book ensina você a refazer essa conta com os seus valores. Não é promessa de ganho.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
   <div class="wrap">
     <h2 class="center">O que você vai <span class="hl">aprender</span></h2>
     <ul class="check">
@@ -225,6 +235,11 @@ footer{padding:28px 0 40px;text-align:center;font-size:13px;color:var(--muted)}
       });
     }, {threshold: 0.3}).observe(oferta);
   }
+  document.querySelectorAll('a[href*="pay.hotmart.com/K108055758S"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.fbq) fbq('track', 'InitiateCheckout', {content_name: 'Bolo de Pote Lucrativo', value: 14.90, currency: 'BRL'});
+    });
+  });
   var sticky = document.getElementById('stickyCta');
   window.addEventListener('scroll', function(){
     if(window.scrollY > 600){ sticky.classList.add('show'); }
