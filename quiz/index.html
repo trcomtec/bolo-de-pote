@@ -255,7 +255,7 @@ function result(){
   ?`<h3>Sua meta cabe na sua rotina</h3><p>Para sobrar ${brl(A.meta)} por mês, bastam ${need===1?"1 fornada":need+" fornadas"} por semana. Você tem tempo para ${f}.</p>`
   :`<h3>Para chegar na sua meta</h3><p>Para sobrar ${brl(A.meta)} por mês seriam ${need} fornadas por semana. Dá para começar com ${f===1?"1":f} e crescer conforme as encomendas aparecerem.</p>`;
  const t=TRAVA[A.trava];$("ttitle").textContent=t[0];$("ttext").textContent=t[1];
- const u=new URL($("buy").href);new URLSearchParams(location.search).forEach((v,k)=>{if(/^utm_|^src$|^sck$/.test(k))u.searchParams.set(k,v)});$("buy").href=u;
+ const u=new URL($("buy").href);new URLSearchParams(location.search).forEach((v,k)=>{if(k==="utm_content")u.searchParams.set(k,v)});$("buy").href=u;
  $("buy").onclick=()=>{if(window.fbq)fbq('track','InitiateCheckout',{value:19.90,currency:'BRL',content_name:'Bolo de Pote Lucrativo'})};
  $("zapnote").textContent=window.LEAD_ENDPOINT?"":"Protótipo: o nome e o WhatsApp ainda não são enviados a lugar nenhum. Na versão no ar, eles vão para o robô de WhatsApp.";
  show("res");
