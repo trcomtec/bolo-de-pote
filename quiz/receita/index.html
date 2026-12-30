@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sua receita grátis — Bolo de Pote</title>
+<meta name="claude:search" content="Quiz de cinco perguntas que calcula quanto sobra vendendo bolo de pote em casa e mostra a conta da fornada. Ao final pede o WhatsApp, mostra o resultado com resposta à principal dúvida e a oferta do guia. Visual de doceria, com pote de bolo ilustrado em rosa e chocolate. Também chamado de funil de quiz ou calculadora de lucro.">
+<!-- Meta Pixel 1606365194275368 (Bolo de Pote): PageView ao abrir, Lead ao enviar nome+WhatsApp, InitiateCheckout no botão Quero o guia -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1606365194275368');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1606365194275368&ev=PageView&noscript=1"></noscript>
+<!-- PONTO DE ENVIO DO LEAD (robô de WhatsApp): preencher LEAD_ENDPOINT com a URL real do webhook/robô
+     somente após o OK do Thiago e a ligação conferida. Vazio = protótipo, nada é enviado.
+     Payload JSON enviado: {nome, whatsapp (só dígitos, com DDD), fornadas_semana, sobra_mes_estimada,
+     meta_mes, trava, experiencia, publico, utm_*, src, sck, origem:"quiz-bolo-de-pote"} -->
+<script>window.LEAD_ENDPOINT="https://atendente-24h.thiagorafael22.workers.dev/quiz-lead";</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff7f8,#24130d);--card:light-dark(#ffffff,#331c13);--ink:light-dark(#3a1f14,#fbe9e4);--soft:light-dark(#7a5446,#d6b3a6);--pink:#e8456b;--pinkbg:light-dark(#ffe1e8,#4a2220);--choc:#5a2d1a;--line:light-dark(#f2cdd6,#55302a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0 0 10px}
+h1{font-size:clamp(34px,7vw,50px)}h2{font-size:clamp(26px,5vw,36px)}
+button,input{font:inherit}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--pink);color:#fff;font-weight:800;font-size:18px;cursor:pointer;text-align:center;text-decoration:none;padding:14px 18px}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible{outline:3px solid var(--choc);outline-offset:2px}
+.wrap{max-width:560px;margin:0 auto;padding:20px 18px 40px}
+.muted{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#intro{min-height:100svh;display:grid;align-content:center;background:var(--pinkbg)}
+#intro .wrap{display:grid;gap:14px}
+#jar{width:min(62vw,250px);margin:0 auto;display:block}
+.tag{font-weight:800;color:var(--pink)}
+</style>
+<section id="intro">
+ <div class="wrap">
+  <svg id="jar" viewBox="0 0 200 240" role="img" aria-label="Pote de bolo com camadas de massa, brigadeiro e morango">
+   <rect x="58" y="18" width="84" height="22" rx="6" fill="#e8456b"/>
+   <rect x="52" y="38" width="96" height="10" rx="4" fill="#c7385a"/>
+   <path d="M50 52h100v150a22 22 0 0 1-22 22H72a22 22 0 0 1-22-22z" fill="#fff" fill-opacity=".55" stroke="#e7b7c3" stroke-width="3"/>
+   <path d="M55 190h90v10a20 20 0 0 1-20 20H75a20 20 0 0 1-20-20z" fill="#f3d38f"/>
+   <rect x="55" y="160" width="90" height="30" fill="#5a2d1a"/>
+   <rect x="55" y="132" width="90" height="28" fill="#f3d38f"/>
+   <rect x="55" y="104" width="90" height="28" fill="#f7a8bb"/>
+   <rect x="55" y="80" width="90" height="24" fill="#5a2d1a"/>
+   <path d="M55 80c10-12 20 4 30-6s20 6 30-4 20 6 30-2v12H55z" fill="#fff"/>
+   <circle cx="100" cy="68" r="11" fill="#e8456b"/><path d="M96 58l4-6 4 6" stroke="#3f8f4a" stroke-width="3" fill="none"/>
+   <path d="M64 112c6 4 12-4 18 0M112 140c6 4 12-4 18 0" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+  </svg>
+  <p class="tag">Conta pronta em 1 minuto</p>
+  <h1>Quanto sobra no seu bolso vendendo bolo de pote?</h1>
+  <p>Responda 5 perguntas sobre a sua rotina e veja a conta da fornada feita para você: quanto custa, quanto vende e quanto sobra.</p>
+  <button class="btn" id="start">Fazer a minha conta</button>
+  <p class="muted">Grátis. Sem cadastro para começar.</p>
+ </div>
+</section>
+
+<style>
+#quiz{display:none;min-height:100svh}
+.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:6px 0 22px}
+.bar i{display:block;height:100%;width:0;background:var(--pink);transition:width .3s}
+.opts{display:grid;gap:12px;margin-top:18px}
+.opt{width:100%;min-height:58px;text-align:start;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:14px 16px;font-weight:700;cursor:pointer}
+.opt:hover{border-color:var(--pink)}
+.back{background:none;border:0;color:var(--soft);padding:10px 0;cursor:pointer;font-weight:700;min-height:44px}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input{width:100%;min-height:52px;border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card);color:var(--ink);font-size:17px}
+.err{color:var(--pink);font-weight:700;min-height:22px;margin:6px 0}
+</style>
+<section id="quiz">
+ <div class="wrap">
+  <button class="back" id="back">‹ Voltar</button>
+  <div class="bar"><i id="prog"></i></div>
+  <p class="muted" id="step"></p>
+  <div id="q"></div>
+ </div>
+</section>
+
+<style>
+#res{display:none}
+.hero{background:var(--choc);color:#fff;padding:26px 0 30px}
+.hero .muted{color:#f2cbbd}
+.big{font:800 clamp(44px,11vw,64px)/1 "Baloo 2",sans-serif;color:#ffd1dc;margin:6px 0}
+.rows{display:grid;gap:8px;margin:18px 0 6px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.row b{font-size:19px}
+.track{grid-column:1/-1;height:12px;border-radius:8px;background:rgba(255,255,255,.18);overflow:hidden}
+.track i{display:block;height:100%;border-radius:8px}
+.box{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;margin:16px 0}
+.box h3{font-size:24px}
+.offer{background:var(--pinkbg);border-color:var(--pink)}
+.price{font:800 44px/1 "Baloo 2",sans-serif;color:var(--pink);margin:8px 0}
+ul.ok{padding:0;list-style:none;margin:10px 0}
+ul.ok li{padding:6px 0 6px 30px;position:relative}
+ul.ok li::before{content:"";position:absolute;left:4px;top:13px;width:12px;height:7px;border-left:3px solid var(--pink);border-bottom:3px solid var(--pink);transform:rotate(-45deg)}
+.fill{border:2px dashed var(--line);border-radius:12px;padding:12px;color:var(--soft);font-size:15px}
+</style>
+<div class="wrap" style="padding-top:24px">
+  <div class="box">
+   <h3>Sua primeira receita, de presente</h3>
+   <p>Para você ver que consegue antes de comprar qualquer coisa: a receita de um sabor do guia, com a lista de ingredientes e o custo de cada pote.</p>
+   <div class="fill" style="border-style:solid;color:var(--ink)">
+    <h4 style="margin:4px 0 8px;font-size:20px">Chocolate com brigadeiro — O Clássico (pote de 250 ml)</h4>
+    <p class="muted">Receita completa do guia Bolo de Pote Lucrativo v2: massa de chocolate (pág. 7–8), brigadeiro cremoso (pág. 11), montagem (pág. 15) e custo (pág. 19–20). Rende 10 a 12 potes.</p>
+    <p><b>Massa de chocolate — ingredientes</b></p>
+    <ul>
+     <li>2 xícaras (chá) de farinha de trigo</li>
+     <li>1 xícara (chá) de chocolate em pó 50% cacau</li>
+     <li>1 e 1/2 xícara (chá) de açúcar</li>
+     <li>1 colher (sopa) de fermento em pó</li>
+     <li>1/2 colher (chá) de bicarbonato de sódio</li>
+     <li>1 pitada de sal</li>
+     <li>3 ovos</li>
+     <li>1 xícara (chá) de leite</li>
+     <li>1/2 xícara (chá) de óleo</li>
+    </ul>
+    <p><b>Massa — modo de preparo</b></p>
+    <ol>
+     <li>Preaqueça o forno a 180°C e unte uma forma retangular média com manteiga e farinha (ou chocolate em pó).</li>
+     <li>Em uma tigela grande, peneire juntos a farinha de trigo, o chocolate em pó, o açúcar, o fermento, o bicarbonato e o sal. Misture bem com o fouet.</li>
+     <li>Em outra tigela, bata ligeiramente os ovos com um garfo e junte o leite e o óleo. Misture.</li>
+     <li>Despeje os ingredientes líquidos sobre os secos e misture com o fouet até obter uma massa lisa e homogênea. Não bata demais — só até incorporar.</li>
+     <li>Despeje na forma e leve ao forno por 35 a 40 minutos. Faça o teste do palito.</li>
+     <li>Retire do forno e deixe esfriar completamente sobre uma grade ou pano de prato limpo antes de usar.</li>
+    </ol>
+    <p><b>Brigadeiro cremoso — ingredientes</b></p>
+    <ul>
+     <li>2 latas de leite condensado (395 g cada)</li>
+     <li>4 colheres (sopa) de chocolate em pó 50% cacau</li>
+     <li>2 colheres (sopa) de manteiga (não use margarina)</li>
+     <li>1 caixinha de creme de leite (200 g)</li>
+    </ul>
+    <p><b>Brigadeiro — modo de preparo</b></p>
+    <ol>
+     <li>Em uma panela de fundo grosso, coloque o leite condensado, o chocolate em pó peneirado e a manteiga.</li>
+     <li>Leve ao fogo baixo, mexendo sem parar com colher de pau ou espátula de silicone, raspando bem o fundo e as laterais.</li>
+     <li>Cozinhe por cerca de 10 a 12 minutos, até atingir o ponto de recheio: ao inclinar a panela, o brigadeiro desgruda do fundo em bloco, mas ainda está cremoso.</li>
+     <li>Desligue o fogo e, ainda quente, misture o creme de leite até incorporar completamente. Isso deixa o brigadeiro mais cremoso e brilhante, e rende mais.</li>
+     <li>Transfira para um prato ou tigela, cubra com plástico em contato (encostando no brigadeiro) e deixe esfriar completamente antes de usar.</li>
+    </ol>
+    <p><b>Montagem (pote de 250 ml)</b></p>
+    <ol>
+     <li>Corte ou esfarele a massa (rodelas finas com faca, usando o pote como medida, ou pedaços médios com as mãos).</li>
+     <li>Primeira camada de massa no fundo do pote, apertando levemente.</li>
+     <li>Umedeça com 1 a 2 colheres (sopa) de calda (1 xícara de leite com 2 colheres de açúcar, ou guaraná). Não encharque.</li>
+     <li>Segunda camada: 2 a 3 colheres (sopa) bem cheias de brigadeiro, espalhando até as bordas.</li>
+     <li>Repita: massa umedecida + brigadeiro (duas sequências completas no pote de 250 ml).</li>
+     <li>Finalize com camada caprichada de brigadeiro e granulado de chocolate por cima.</li>
+     <li>Tampe, etiquete com sabor e data e leve à geladeira por pelo menos 2 horas antes de vender.</li>
+    </ol>
+    <p><b>Custo dessa fornada (exemplo do guia, pág. 19–20)</b></p>
+    <ul>
+     <li>Massa de chocolate: R$ 10,90 · Brigadeiro cremoso: R$ 19,00 · Embalagens e outros: R$ 16,80</li>
+     <li>Custo total da fornada de 12 potes: <b>R$ 46,70</b> · Custo por pote: <b>R$ 3,89</b></li>
+     <li>Preço de venda sugerido no guia: R$ 10,00 · Sobra por pote no exemplo: R$ 6,11, se vender todos</li>
+    </ul>
+    <p class="muted">Custos variam por cidade e mercado; o guia ensina a refazer a conta com os seus preços. Exemplo de conta, não promessa de ganho.</p>
+   </div>
+  </div>
+  <div class="box offer">
+   <h3>Bolo de Pote Lucrativo</h3>
+   <p>O guia completo para fazer, montar, conservar e vender bolo de pote saindo da sua cozinha.</p>
+   <ul class="ok">
+    <li>3 massas, 5 recheios e 6 combinações, com quantidades e custo</li>
+    <li>Bônus: guia de precificação para saber o preço certo de cada pote</li>
+    <li>Bônus: mensagens prontas de WhatsApp para vender para quem você conhece</li>
+    <li>Conta da primeira fornada: começa com R$ 46,70 de ingredientes</li>
+   </ul>
+   <div class="price">R$ 19,90</div>
+   <p class="muted">Pagamento único, no Pix ou no cartão. Acesso na hora.</p>
+   <a class="btn" id="buy" href="https://pay.hotmart.com/K108055758S?off=lfcxcpiw&checkoutMode=10">Quero o guia por R$ 19,90</a>
+   <p><b>Garantia de ação:</b> faça a primeira fornada. Se em 30 dias você não vender nenhum pote, devolvemos o seu dinheiro.</p>
+   <p class="muted">No checkout você pode incluir o Pack 30 Receitas Premium por mais R$ 9,90, se quiser.</p>
+  </div>
+</div>
